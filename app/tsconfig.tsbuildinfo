@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/components/Builder.tsx","./src/components/Findings.tsx","./src/components/Metrics.tsx","./src/components/Runner.tsx","./src/lib/metrics.test.ts","./src/lib/metrics.ts","./src/lib/sample.ts","./src/lib/scorecard.test.ts","./src/lib/scorecard.ts","./src/lib/storage.test.ts","./src/lib/storage.ts"],"version":"5.8.3"}

@@ -1,0 +1,242 @@
+[
+ {
+  "module": "M1 Failure modes",
+  "set": "Drill set 1",
+  "n": 1,
+  "question": "Which failure mode does a finding of “communication could be improved” exemplify, and why does the phrase fail the finding test?"
+ },
+ {
+  "module": "M1 Failure modes",
+  "set": "Drill set 1",
+  "n": 2,
+  "question": "An exercise tests whether the SOC can detect a novel technique in a sandbox. Which exercise level is this, and what tool family does it belong to?"
+ },
+ {
+  "module": "M1 Failure modes",
+  "set": "Drill set 1",
+  "n": 3,
+  "question": "Name the five links of the operating model and the evidence each produces."
+ },
+ {
+  "module": "M1 Failure modes",
+  "set": "Drill set 1",
+  "n": 4,
+  "question": "A sponsor wants “a big ransomware exercise to show the board we take security seriously.” Draft the two sentences that reframe this into a testable objective."
+ },
+ {
+  "module": "M1 Failure modes",
+  "set": "Drill set 1",
+  "n": 5,
+  "question": "True or false: a tabletop that runs smoothly with no silences was probably a successful exercise. Justify in one paragraph."
+ },
+ {
+  "module": "M2 Scoping & maturity",
+  "set": "Drill set 2",
+  "n": 1,
+  "question": "Rewrite “how mature is your IRP?” as two behavior-based questions."
+ },
+ {
+  "module": "M2 Scoping & maturity",
+  "set": "Drill set 2",
+  "n": 2,
+  "question": "What does divergence between executive and operational answers to the same scoping question tell you, and where does it belong in your notes?"
+ },
+ {
+  "module": "M2 Scoping & maturity",
+  "set": "Drill set 2",
+  "n": 3,
+  "question": "State the non-negotiable ladder rule and the exact circumstances in which you would refuse to sell an L3."
+ },
+ {
+  "module": "M2 Scoping & maturity",
+  "set": "Drill set 2",
+  "n": 4,
+  "question": "A client claims L3 maturity but cannot name the top findings of their last exercise. What level do you scope, and what do you tell them?"
+ },
+ {
+  "module": "M2 Scoping & maturity",
+  "set": "Drill set 2",
+  "n": 5,
+  "question": "List the four scoping questions in order and explain why duration is absent from the list."
+ },
+ {
+  "module": "M3 RoE & roles",
+  "set": "Drill set 3",
+  "n": 1,
+  "question": "Name the five participant types and the distinct job of each."
+ },
+ {
+  "module": "M3 RoE & roles",
+  "set": "Drill set 3",
+  "n": 2,
+  "question": "Why must the RoE exist before scenario design, not after?"
+ },
+ {
+  "module": "M3 RoE & roles",
+  "set": "Drill set 3",
+  "n": 3,
+  "question": "Draft the communication-rules clause for an organization whose real incident channel is a group chat the whole company reads."
+ },
+ {
+  "module": "M3 RoE & roles",
+  "set": "Drill set 3",
+  "n": 4,
+  "question": "A stakeholder asks why Legal must attend a “technical” exercise. Answer in three sentences using Merlion Pay’s MP-INJ-06 as evidence."
+ },
+ {
+  "module": "M3 RoE & roles",
+  "set": "Drill set 3",
+  "n": 5,
+  "question": "What is the worst tabletop communication accident the tagging rule prevents, and how does the clause wording make it preventable rather than merely discouraged?"
+ },
+ {
+  "module": "M4 Scenario design",
+  "set": "Drill set 4",
+  "n": 1,
+  "question": "“The SOC would detect this and escalate” — explain in two sentences why this disqualifies a phase from the scenario."
+ },
+ {
+  "module": "M4 Scenario design",
+  "set": "Drill set 4",
+  "n": 2,
+  "question": "Score MP-INJ-04 (the red herring) and defend the low Consequence score."
+ },
+ {
+  "module": "M4 Scenario design",
+  "set": "Drill set 4",
+  "n": 3,
+  "question": "Convert this trivia inject into a decision inject: “a 40-line log excerpt contains a base64 blob encoding the staging path.”"
+ },
+ {
+  "module": "M4 Scenario design",
+  "set": "Drill set 4",
+  "n": 4,
+  "question": "Which good-scenario attribute does the payment-tampering twist (instead of plain ransomware) express, and why does it matter for the room’s engagement?"
+ },
+ {
+  "module": "M4 Scenario design",
+  "set": "Drill set 4",
+  "n": 5,
+  "question": "Name the three lines you must write for every decision point before writing prose."
+ },
+ {
+  "module": "M5 The MSEL",
+  "set": "Drill set 5",
+  "n": 1,
+  "question": "Which MSEL column is “the most important field,” and what does its absence indicate?"
+ },
+ {
+  "module": "M5 The MSEL",
+  "set": "Drill set 5",
+  "n": 2,
+  "question": "Name the five facilitator-note questions and explain why “wrong path” belongs in private notes, not in the inject."
+ },
+ {
+  "module": "M5 The MSEL",
+  "set": "Drill set 5",
+  "n": 3,
+  "question": "What are the three parts of a variance note?"
+ },
+ {
+  "module": "M5 The MSEL",
+  "set": "Drill set 5",
+  "n": 4,
+  "question": "Why are inject IDs (MP-INJ-01…) load-bearing across the whole program?"
+ },
+ {
+  "module": "M5 The MSEL",
+  "set": "Drill set 5",
+  "n": 5,
+  "question": "An MSEL entry specifies six procedural steps and no decision. Rewrite it per Pitfall Lab 5."
+ },
+ {
+  "module": "M6 Facilitation",
+  "set": "Drill set 6",
+  "n": 1,
+  "question": "List the five stall states and the correct response class for each."
+ },
+ {
+  "module": "M6 Facilitation",
+  "set": "Drill set 6",
+  "n": 2,
+  "question": "Write a reframe nudge for an executive who wants to skip containment discussion and “jump to the comms part.”"
+ },
+ {
+  "module": "M6 Facilitation",
+  "set": "Drill set 6",
+  "n": 3,
+  "question": "The room asks “what should we do?” in unison. Give the two disciplined sentences that follow."
+ },
+ {
+  "module": "M6 Facilitation",
+  "set": "Drill set 6",
+  "n": 4,
+  "question": "Why does answering “destroy the finding”? Answer in one paragraph a consultant could repeat to a skeptical manager."
+ },
+ {
+  "module": "M6 Facilitation",
+  "set": "Drill set 6",
+  "n": 5,
+  "question": "Name three changes a remote session requires and three disciplines that do not change."
+ },
+ {
+  "module": "M7 Findings & AAR",
+  "set": "Drill set 7",
+  "n": 1,
+  "question": "What exactly does the hot-wash produce, and what does it deliberately not produce?"
+ },
+ {
+  "module": "M7 Findings & AAR",
+  "set": "Drill set 7",
+  "n": 2,
+  "question": "Convert to a finding: “At MP-INJ-05 the team waited for the infrastructure lead to check backups; he was in a flight; nobody else knew the restore procedure.”"
+ },
+ {
+  "module": "M7 Findings & AAR",
+  "set": "Drill set 7",
+  "n": 3,
+  "question": "Why is resistance to naming owners itself a governance finding?"
+ },
+ {
+  "module": "M7 Findings & AAR",
+  "set": "Drill set 7",
+  "n": 4,
+  "question": "Order the validation ladder from weakest to strongest and say which rung a High-severity finding demands."
+ },
+ {
+  "module": "M7 Findings & AAR",
+  "set": "Drill set 7",
+  "n": 5,
+  "question": "Which two metrics must be read together to keep closure numbers honest, and why?"
+ },
+ {
+  "module": "M8 Program",
+  "set": "Drill set 8",
+  "n": 1,
+  "question": "State the Definition of Done chain and name the link most often missing in practice."
+ },
+ {
+  "module": "M8 Program",
+  "set": "Drill set 8",
+  "n": 2,
+  "question": "Which of the ten final-checklist questions does the “drawer” engagement of Pitfall Lab 8 fail first?"
+ },
+ {
+  "module": "M8 Program",
+  "set": "Drill set 8",
+  "n": 3,
+  "question": "Give two reasons a scenario family should be retired after roughly three runs."
+ },
+ {
+  "module": "M8 Program",
+  "set": "Drill set 8",
+  "n": 4,
+  "question": "What makes the retainer model strategically valuable beyond revenue?"
+ },
+ {
+  "module": "M8 Program",
+  "set": "Drill set 8",
+  "n": 5,
+  "question": "Draft the sponsor-view row (current / prior / target / interpretation / next validation) for time-to-containment-decision: Q0 22:00, Q1 14:30, target 10:00."
+ }
+]

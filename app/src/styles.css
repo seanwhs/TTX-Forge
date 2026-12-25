@@ -1,0 +1,90 @@
+:root {
+  --teal: #15857a;
+  --teal-dark: #0c5b53;
+  --orange: #ff862f;
+  --ink: #1c2a33;
+  --ink-soft: #4a5b66;
+  --bg: #f4f7f8;
+  --surface: #ffffff;
+  --line: #d5e0e5;
+  --danger: #b8412e;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+button {
+  font: inherit;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+button:hover { border-color: var(--teal); }
+button.primary { background: var(--teal); border-color: var(--teal); color: #fff; font-weight: 600; }
+button.warn { background: var(--orange); border-color: var(--orange); color: #fff; font-weight: 600; }
+input, textarea, select {
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 6px 10px;
+  width: 100%;
+  background: var(--surface);
+  color: var(--ink);
+}
+textarea { min-height: 64px; resize: vertical; }
+label { font-size: 12px; font-weight: 600; color: var(--ink-soft); display: block; margin-bottom: 4px; }
+
+.app-shell { max-width: 1180px; margin: 0 auto; padding: 16px; }
+.topbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 14px; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 12px; margin-bottom: 14px; flex-wrap: wrap;
+}
+.brand { font-weight: 700; color: var(--teal-dark); letter-spacing: 0.02em; }
+.brand small { display: block; font-weight: 500; color: var(--ink-soft); font-size: 11px; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tabs button.active { background: var(--teal); color: #fff; border-color: var(--teal); font-weight: 600; }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin-bottom: 14px; }
+.card h2 { margin: 0 0 10px; font-size: 16px; color: var(--teal-dark); }
+.card h3 { margin: 12px 0 8px; font-size: 14px; color: var(--ink); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (max-width: 860px) { .grid2, .grid3 { grid-template-columns: 1fr; } }
+
+.chip {
+  display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 11px; font-weight: 600;
+  background: rgba(21, 133, 122, 0.12); color: var(--teal-dark); margin-right: 6px;
+}
+.chip.orange { background: rgba(255, 134, 47, 0.15); color: #9c4a10; }
+.chip.red { background: rgba(184, 65, 46, 0.12); color: var(--danger); }
+
+.inject-row { border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin-bottom: 10px; background: var(--surface); }
+.inject-row.delivered { border-left: 4px solid var(--teal); }
+.inject-row.pending { border-left: 4px solid var(--line); }
+.inject-row .meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 6px; }
+.mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 12px; color: var(--ink-soft); }
+.obs-entry { border-top: 1px dashed var(--line); margin-top: 8px; padding-top: 8px; font-size: 13px; }
+
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.metric-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
+.metric-card .value { font-size: 24px; font-weight: 700; color: var(--teal-dark); }
+.metric-card .label { font-size: 12px; color: var(--ink-soft); }
+
+table.data { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.data th { text-align: left; background: var(--teal); color: #fff; padding: 6px 8px; }
+table.data td { border-bottom: 1px solid var(--line); padding: 6px 8px; vertical-align: top; }
+table.data tr:nth-child(even) td { background: #f0ede5; }
+
+.banner {
+  background: #fff7ef; border: 1px solid #f0c9a0; color: #7a4a12; border-radius: 10px;
+  padding: 8px 12px; font-size: 13px; margin-bottom: 12px;
+}
+.empty { color: var(--ink-soft); font-size: 13px; font-style: italic; }
+.row-actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }

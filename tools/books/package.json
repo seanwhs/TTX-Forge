@@ -1,0 +1,11 @@
+{
+  "name": "ttx-forge-book-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FOSS toolchain that generates the TTX Forge books, workbook, and guides (docx via docx-js).",
+  "license": "CC-BY-SA-4.0",
+  "dependencies": {
+    "docx": "^9.5.1",
+    "image-size": "^2.0.2"
+  }
+}

@@ -1,0 +1,51 @@
+{
+ "title": "TTX Forge — Multi-Part Tutorial Series",
+ "subtitle": "Rebuild the reference application from an empty directory — Target → Concept → Implementation → Verification.",
+ "parts": [
+  {
+   "file": "part-00-introduction.md",
+   "title": "Part 0 — Introduction: Outcomes, Architecture, and Workspace Setup",
+   "module": "Series overview"
+  },
+  {
+   "file": "part-01-data-model.md",
+   "title": "Part 1 — The Data Model: Modeling the MSEL as Typed Data",
+   "module": "M1 data model"
+  },
+  {
+   "file": "part-02-persistence.md",
+   "title": "Part 2 — Persistence: localStorage, Export/Import, and the Reset Protocol",
+   "module": "M2 storage"
+  },
+  {
+   "file": "part-03-builder.md",
+   "title": "Part 3 — The Exercise Builder: Make the Design Discipline Mechanical",
+   "module": "M3 builder"
+  },
+  {
+   "file": "part-04-runner.md",
+   "title": "Part 4 — The Exercise Runner: The Facilitator Console",
+   "module": "M4 runner"
+  },
+  {
+   "file": "part-05-metrics.md",
+   "title": "Part 5 — Metrics and Exports: The Sponsor View, Computed From Timestamps",
+   "module": "M5 metrics"
+  },
+  {
+   "file": "part-06-findings.md",
+   "title": "Part 6 — The Findings Tracker: Where Observations Become Accountability",
+   "module": "M6 findings"
+  },
+  {
+   "file": "part-07-testing-build.md",
+   "title": "Part 7 — Testing, Build, and the Embed Contract",
+   "module": "M7 quality gates"
+  },
+  {
+   "file": "part-08-deployment.md",
+   "title": "Part 8 — Portal Embedding and GitHub Pages Deployment",
+   "module": "M8 deployment"
+  }
+ ]
+}

@@ -1,0 +1,676 @@
+{
+ "title": "The TTX Forge Companion Workbook",
+ "subtitle": "Labs, exercises, checklists, and answer keys for the Cyber Tabletop Field Manual — Draft Edition",
+ "meta": [
+  "Author: Sean Wong — Enterprise Architect, ACTA-certified Technical Trainer",
+  "Companion to: TTX Forge: The Cyber Tabletop Field Manual",
+  "License: Code MIT / Text and figures CC BY-SA 4.0",
+  "Status: Draft Edition (complete content, pre-publication review)"
+ ],
+ "id": "companion-workbook",
+ "abstract": [
+  "This workbook turns every chapter of the field manual into hands-on practice. Each of the eight modules contains a **lab** (a worked activity, often using the TTX Forge reference application), a **drill set** (short exercises with full answers), a **checklist** (transferable to real engagements), and where relevant a **print worksheet** (also available with print styling from the website’s Worksheets page).",
+  "Three rules govern the workbook. First, all case-study material — Merlion Pay Pte. Ltd. and everyone in it — is *illustrative sample data* for teaching; it describes no real organization and grants no policy or legal advice. Second, every lab self-check has a complete worked answer in the module’s answer key, so the workbook can be used fully self-paced. Third, the labs follow the field manual’s operating model — risk, decision, observation, finding, validation — so what you practice here is the chain, not isolated tricks.",
+  "Suggested pacing for a six-week self-paced cohort: one module per week, labs on weekdays, the module’s drill set over the weekend. The two-day workshop compression is mapped in the Trainer Guide."
+ ],
+ "license": "CC BY-SA 4.0 (text and figures) — Draft Edition",
+ "figures": false,
+ "chapters": [
+  {
+   "title": "Module 1 — Failure Modes and the Operating Model",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "**Learning objectives.** Recognize the five failure modes in real engagement narratives; state the five-link operating model (risk → decision → observation → finding → validation) from memory; classify a proposed exercise by the benefit it actually serves."
+    },
+    {
+     "type": "keybox",
+     "title": "Lab 1.1 — Diagnose the generic scenario",
+     "paras": [
+      "**Objective:** Convert Chapter 1’s Pitfall Lab into a reusable diagnostic.",
+      "**Before you start:** You have read Chapter 1 and can name the five failure modes without looking.",
+      "**Steps:** Score each inject of the template ransomware tabletop (phishing → encryption → ransom note) on the five Decision-Friction Scorecard dimensions. Then rewrite Inject 1 to target a specific organizational uncertainty of your choosing — if you have a real client or employer in mind, use their context (sanitized); otherwise use Merlion Pay’s vendor MFA exception.",
+      "**Deliverable:** A one-page diagnosis: scorecard table for the three original injects, the rewritten Inject 1, and the evidence your rewrite would produce under the operating model.",
+      "**Self-check:** Your rewrite scores 2-3 on at least two dimensions, names a decision and an owner, and would still be plausible to the IR lead."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Drill set 1"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Which failure mode does a finding of “communication could be improved” exemplify, and why does the phrase fail the finding test?",
+      "An exercise tests whether the SOC can detect a novel technique in a sandbox. Which exercise level is this, and what tool family does it belong to?",
+      "Name the five links of the operating model and the evidence each produces.",
+      "A sponsor wants “a big ransomware exercise to show the board we take security seriously.” Draft the two sentences that reframe this into a testable objective.",
+      "True or false: a tabletop that runs smoothly with no silences was probably a successful exercise. Justify in one paragraph."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Answer key 1"
+    },
+    {
+     "type": "para",
+     "text": "**1.** Failure Mode 3, the template AAR. The phrase fails the finding test because it names no process gap, cites no timestamped observation, and has no owner, date, or validation method — it is a category of disappointment that could describe any organization."
+    },
+    {
+     "type": "para",
+     "text": "**2.** L4, validation — and technically the question is answered by a purple-team/detection-validation workstream rather than a pure tabletop; the tabletop’s job was to *motivate and scope* that validation."
+    },
+    {
+     "type": "para",
+     "text": "**3.** Risk (a client-specific risk hypothesis) → Decision (a decision point and accountable role) → Observation (timestamped behavior and variance) → Finding (a specific, evidence-based gap) → Validation (a micro-exercise or verification event that proves the gap closed)."
+    },
+    {
+     "type": "para",
+     "text": "**4.** Sample reframe: “Instead of demonstrating seriousness, let us test the two decisions a real ransomware event would force first — declaring the incident on a weekend, and committing to containment before backup confidence is known. The board sees the evidence: findings with owners and validation dates.” (Mark as illustrative; adapt to the sponsor’s actual uncertainty.)"
+    },
+    {
+     "type": "para",
+     "text": "**5.** False — in this discipline, smoothness usually means nothing was tested. Rooms without stalls generally met a generic scenario or a facilitator who answered for the team; the silences and their resolution are where findings form. A smooth exercise is suspicious, not successful."
+    },
+    {
+     "type": "h2",
+     "text": "Checklist 1 — Before you design anything"
+    },
+    {
+     "type": "list",
+     "items": [
+      "I can state the sponsor’s genuine uncertainty in one sentence (the design north star).",
+      "I have written which two or three of the seven exercise benefits this engagement serves.",
+      "I have named the failure mode most likely to bite this engagement, and the chapter that prevents it.",
+      "I can state the five operating-model links and what evidence each produces."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Module 2 — Scoping and Maturity Calibration",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "**Learning objectives.** Run the four scoping questions against a real (or Merlion Pay) engagement; design a 15-20 minute scoping questionnaire; run a diagnostic workshop with behavior-based probes; place an organization on the maturity ladder using behavioral evidence."
+    },
+    {
+     "type": "keybox",
+     "title": "Lab 2.1 — Build the scoping questionnaire",
+     "paras": [
+      "**Objective:** Produce a questionnaire you can send to your next client or stakeholder.",
+      "**Before you start:** Chapter 2, plus six to ten real context details about the target organization (or Merlion Pay’s profile from Chapter 1.6).",
+      "**Steps:** Draft a questionnaire covering the six areas (organizational context, IRP usage history, prior incident friction, third-party risk, exercise history, sponsor uncertainty). Include the critical question verbatim. Limit the whole instrument to 15-20 minutes of respondent effort: no matrix questions, no maturity self-ratings, at least three open “tell me about the last time” prompts. Pilot it on a colleague and note every question that produced a story versus a shrug.",
+      "**Deliverable:** The questionnaire, plus a half-page pilot note listing which questions earned stories.",
+      "**Self-check:** A respondent can finish in 20 minutes; at least one question would have caught Merlion Pay’s vendor MFA exception; no question asks for a self-assessed maturity score."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Drill set 2"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Rewrite “how mature is your IRP?” as two behavior-based questions.",
+      "What does divergence between executive and operational answers to the same scoping question tell you, and where does it belong in your notes?",
+      "State the non-negotiable ladder rule and the exact circumstances in which you would refuse to sell an L3.",
+      "A client claims L3 maturity but cannot name the top findings of their last exercise. What level do you scope, and what do you tell them?",
+      "List the four scoping questions in order and explain why duration is absent from the list."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Answer key 2"
+    },
+    {
+     "type": "para",
+     "text": "**1.** Two acceptable rewrites: “Tell me about the last time the IRP was opened during a real incident — who opened it, which section, did it help?” and “Walk me through what happened the last time someone declared an incident after hours: who decided, and how long did it take?” Both ask for behavior with time, actor, and artifact."
+    },
+    {
+     "type": "para",
+     "text": "**2.** Divergence is information about the organization’s self-awareness gap — often the first finding, before any inject runs. It belongs in the engagement notes (and, if confirmed during the exercise, in the AAR), not in the scenario; planting it as a trap risks ambush theater."
+    },
+    {
+     "type": "para",
+     "text": "**3.** Never recommend L3 or L4 if the client’s L1/L2 findings from prior exercises are not closed. You would refuse the L3 when prior findings are open and the organization is not resourced to fix them — the honest proposal is a smaller exercise that closes the old findings first."
+    },
+    {
+     "type": "para",
+     "text": "**4.** Scope L2 (or even L1) and say why plainly: inability to recall prior findings signals those exercises produced no lasting value, so repeating their shape wastes budget. The proposal closes the loop: same north star, lower ladder rung, explicit finding-closure objectives."
+    },
+    {
+     "type": "para",
+     "text": "**5.** What is the client actually worried about? Where is their maturity, behaviorally? What decisions do we want to expose? What does done look like? Duration is absent because it is a logistics consequence of the decision list (15-25 minutes per decision point), not a design input; leading with duration produces content that fits the calendar instead of content that tests the risk."
+    },
+    {
+     "type": "h2",
+     "text": "Checklist 2 — Scoping gate"
+    },
+    {
+     "type": "list",
+     "items": [
+      "The critical question has been asked of at least two people, and I know where the answers diverge.",
+      "The maturity placement cites behavioral evidence, not the client’s claim.",
+      "Prior-exercise findings status is known, and the ladder rule has been applied.",
+      "Done is defined as an organizational change that can be demonstrated, not as a deliverable."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Module 3 — Rules of Engagement, Roles, and the Charter",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "**Learning objectives.** Draft a complete seven-element RoE; assign the five participant types and command roles for a mixed-function exercise; produce a one-page charter; write ground rules that protect psychological safety."
+    },
+    {
+     "type": "keybox",
+     "title": "Lab 3.1 — Write the Merlion Pay RoE and charter",
+     "paras": [
+      "**Objective:** Exercise the RoE before the scenario — the book’s own gate, applied to the case study.",
+      "**Before you start:** Chapter 3 and Wei Lin’s north-star sentence (Chapter 1.6).",
+      "**Steps:** Write the RoE using the seven-element table (each element one to two sentences, plain language), then fill the one-page charter: objectives tied to the north star, scope, roster with the five participant types plus command roles (Priya as IC, Grace as scribe, Sean as facilitator-consultant, Wei Lin as sponsor), schedule, ground rules, signature lines. Then run the “challenge test”: for three plausible mid-exercise challenges (a participant wants to contact the real vendor; a manager demands the AAR be softened; someone asks if findings go in their performance review), write the exact response that cites the RoE clause.",
+      "**Deliverable:** RoE (one page), charter (one page), and the three challenge responses.",
+      "**Self-check:** Every challenge response quotes or paraphrases a specific clause; the no-blame clause survives being read aloud without sounding like legalese; nothing in the RoE promises technical answers from the facilitator."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Drill set 3"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Name the five participant types and the distinct job of each.",
+      "Why must the RoE exist before scenario design, not after?",
+      "Draft the communication-rules clause for an organization whose real incident channel is a group chat the whole company reads.",
+      "A stakeholder asks why Legal must attend a “technical” exercise. Answer in three sentences using Merlion Pay’s MP-INJ-06 as evidence.",
+      "What is the worst tabletop communication accident the tagging rule prevents, and how does the clause wording make it preventable rather than merely discouraged?"
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Answer key 3"
+    },
+    {
+     "type": "para",
+     "text": "**1.** SMEs perform their real roles in the discussion; Observers support and watch without participating; the Facilitator conducts — injects, pacing, moderation; the Scribe captures notes, decisions, and action items as a non-participating third party; the Sponsor sets goals, helps select the scenario, observes, receives the AAR, and owns the prioritization of improvement actions."
+    },
+    {
+     "type": "para",
+     "text": "**2.** Because the RoE is the design constraint: its scope lines bound the scenario (no real contact, no production data), its consultant-role clause shapes every inject’s facilitator note, and its signature is the design gate — designing before signing invites scope drift and end-stage renegotiation."
+    },
+    {
+     "type": "para",
+     "text": "**3.** Sample clause (illustrative): “All exercise traffic carries the prefix [TTX] in the company chat. The company-wide incident channel is never used for exercise content. Exercise-only channels are created before start and archived after the AAR.” The clause names the real channel explicitly — discouragement is not prevention."
+    },
+    {
+     "type": "para",
+     "text": "**4.** At MP-INJ-06 the incident becomes a notification and communications decision: regulator duties, customer messaging, and timing all cross Legal’s desk. Without Legal in the room the exercise tests a fictional Legal by proxy, and the finding (“notification ownership unclear”) would be guesswork. Real incidents cross functions; exercises must cast them."
+    },
+    {
+     "type": "para",
+     "text": "**5.** A participant posting scenario content — a fake ransom note, a synthetic vendor name — into the real incident channel, where responders or automation treat it as an actual event. The clause prevents it mechanically: exercise traffic lives only in tagged, dedicated channels, so the accident is a rule violation, not a judgment call."
+    },
+    {
+     "type": "h2",
+     "text": "Checklist 3 — Governance gate"
+    },
+    {
+     "type": "list",
+     "items": [
+      "RoE signed by the sponsor before design started.",
+      "Roster includes legal, communications, and business operations — and people who can change the process.",
+      "Ground rules card is short enough to photograph and includes “I don’t know is acceptable.”",
+      "All artifacts are visibly synthetic and tagged [TTX]."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Module 4 — Scenario Design and the Scorecard",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "**Learning objectives.** Build an attack chain from a real risk profile; map it to ATT&CK; write decision points with decision, owner, and observable behavior; score and rebalance injects with the Decision-Friction Scorecard; deploy one red herring that tests prioritization."
+    },
+    {
+     "type": "keybox",
+     "title": "Lab 4.1 — Design the Merlion Pay scenario",
+     "paras": [
+      "**Objective:** Produce the scenario that the MSEL module and the app will consume.",
+      "**Before you start:** Chapters 4.1-4.3, Wei Lin’s north star, and the ATT&CK table (Table 4.1).",
+      "**Steps:** Write the scenario narrative (beginning, middle, end, under 400 words), list five decision points in the three-line format (decision / owner / observable behavior), map each to an ATT&CK technique, and score every inject on the scorecard. Redesign any inject scoring 0-1 on Ambiguity *and* Ownership. Place one red herring and justify its position on the staircase.",
+      "**Deliverable:** Scenario narrative, decision-point list with mappings, scorecard table, and a one-paragraph staircase rationale.",
+      "**Self-check:** Every decision point has all three lines; no inject scores 3 on all five dimensions at the start; the red herring arrives mid-exercise and tests prioritization, not obedience."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Drill set 4"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "“The SOC would detect this and escalate” — explain in two sentences why this disqualifies a phase from the scenario.",
+      "Score MP-INJ-04 (the red herring) and defend the low Consequence score.",
+      "Convert this trivia inject into a decision inject: “a 40-line log excerpt contains a base64 blob encoding the staging path.”",
+      "Which good-scenario attribute does the payment-tampering twist (instead of plain ransomware) express, and why does it matter for the room’s engagement?",
+      "Name the three lines you must write for every decision point before writing prose."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Answer key 4"
+    },
+    {
+     "type": "para",
+     "text": "**1.** It describes a linear response, not a decision: no choice between plausible paths, no ownership question, no observable behavioral fork. Phases without decisions produce observations of routine, and routine generates no findings."
+    },
+    {
+     "type": "para",
+     "text": "**2.** MP-INJ-04 scores roughly 1-2-2-1-2. The Consequence score is deliberately low: the herring itself is benign, and its learning value is in the *prioritization behavior* it provokes — treating it as a crisis would be the finding. (Answers vary; defended scores are what the lab grades.)"
+    },
+    {
+     "type": "para",
+     "text": "**3.** Rewrite (illustrative): “Alert summary: the staging path used by the tampering payload appears in gateway logs as an encoded string; the decoded path is /srv/stage/paytoggle. Decision: does the team treat this as containment evidence now, or preserve for forensics first — and who owns that call?” The decode moves to facilitator notes as a bonus observation."
+    },
+    {
+     "type": "para",
+     "text": "**4.** Relevance: it comes from the client’s own incident history (Merlion Pay’s payment-toggling pattern), so participants recognize the stakes and engage their real processes instead of their mental movie of ransomware."
+    },
+    {
+     "type": "para",
+     "text": "**5.** The decision (the concrete choice), the owner (who should make it, or the ambiguity you intend to expose), and the observable behavior (what distinguishes a strong response in the room)."
+    },
+    {
+     "type": "h2",
+     "text": "Checklist 4 — Scenario gate"
+    },
+    {
+     "type": "list",
+     "items": [
+      "The chain is built from the client’s environment and passes the credibility test with the IR lead.",
+      "Every phase has decision, owner, and observable behavior.",
+      "Every inject scores at least one 2 on the scorecard; the staircase has no cliff.",
+      "Techniques are mapped to ATT&CK; the scenario has a beginning, middle, and end."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Module 5 — Building the MSEL",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "**Learning objectives.** Produce a complete MSEL with all eleven columns; write expected responses that survive the “clear enough to test” standard; author facilitator notes (why / wrong path / nudge / hold-push-pivot / optional); prepare variance tracking."
+    },
+    {
+     "type": "keybox",
+     "title": "Lab 5.1 — MSEL the Merlion Pay scenario (and drive it in the app)",
+     "paras": [
+      "**Objective:** Turn the Module 4 design into the facilitator’s operating document — then into data.",
+      "**Before you start:** Module 4 deliverable, Table 5.1’s columns, and the reference application (open the built-in Merlion Pay exercise).",
+      "**Steps:** Build the MSEL: every inject from Module 4 gets all eleven columns, with complete facilitator notes. Then recreate the same exercise in the app’s Builder (objectives, injects, expected responses, scorecard values) and run it solo in the Runner to verify the MSEL survives contact with the tooling: timers fire, variance fields accept timestamps, and the CSV export round-trips.",
+      "**Deliverable:** The full MSEL document plus the app’s exported JSON/CSV for the same exercise.",
+      "**Self-check:** Reading only the Inject Content column, a facilitator could run the exercise; reading only Expected Response plus notes, a stand-in facilitator could handle stalls; the export’s inject IDs match the document exactly."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Drill set 5"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Which MSEL column is “the most important field,” and what does its absence indicate?",
+      "Name the five facilitator-note questions and explain why “wrong path” belongs in private notes, not in the inject.",
+      "What are the three parts of a variance note?",
+      "Why are inject IDs (MP-INJ-01…) load-bearing across the whole program?",
+      "An MSEL entry specifies six procedural steps and no decision. Rewrite it per Pitfall Lab 5."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Answer key 5"
+    },
+    {
+     "type": "para",
+     "text": "**1.** Expected Response. If you cannot write the decision, owner, and observable behavior the inject tests, the inject probably does not belong — absence signals a discussion topic masquerading as a designed moment."
+    },
+    {
+     "type": "para",
+     "text": "**2.** Why it exists; the likely wrong path; the nudge if stalled; hold, push, or pivot; optional or required. “Wrong path” is private because a visible wrong path teaches participants to perform for the designer instead of responding as they would in reality."
+    },
+    {
+     "type": "para",
+     "text": "**3.** What was expected; what happened (with timestamps); the significance — none (better path), a finding (real gap), or an exercise artifact (confusing inject)."
+    },
+    {
+     "type": "para",
+     "text": "**4.** Stable IDs tie observations to findings to validation activities across artifacts and time — the AAR cites “at MP-INJ-03…”, the metrics reference the same IDs, and the next quarter’s validation injects re-test them. They are the program’s foreign key."
+    },
+    {
+     "type": "para",
+     "text": "**5.** Decision: contain now versus preserve for forensics. Owner: incident commander (with IT ops executing). Observable: a containment COA with a blast-radius statement, or a documented preservation rationale — either is acceptable; the drift between them is logged as variance. Procedure belongs to the client’s playbook, not the MSEL."
+    },
+    {
+     "type": "h2",
+     "text": "Checklist 5 — MSEL gate"
+    },
+    {
+     "type": "list",
+     "items": [
+      "All eleven columns filled for every inject.",
+      "Every Expected Response names decision, owner, observable behavior.",
+      "Facilitator notes exist for every inject, including one red herring’s “correct deprioritization” note.",
+      "Variance columns are ready before the exercise starts (not improvised after)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Module 6 — Facilitation Discipline",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "**Learning objectives.** Hold the 20 percent rule under pressure; diagnose the five stall states; apply the two-minute rule; deploy the five nudge families verbatim; run the eight-step conduct loop; adapt facilitation to remote sessions."
+    },
+    {
+     "type": "keybox",
+     "title": "Lab 6.1 — The stall drill (with the app as console)",
+     "paras": [
+      "**Objective:** Build reflexes for the moment the room goes quiet.",
+      "**Before you start:** Chapter 6 and the app’s Runner loaded with Merlion Pay.",
+      "**Steps:** Run the built-in exercise solo in “facilitator rehearsal” mode: at each inject, write your nudge line for the plausible stall described in the facilitator notes *before* revealing the note’s suggestion. Cover at least one stall per nudge family. Then deliver the exercise to two colleagues as participants and count your talk-time: aim for under 20 percent, and log every moment you wanted to answer but didn’t.",
+      "**Deliverable:** A nudge script (one line per family), the rehearsal log, and your measured talk-time.",
+      "**Self-check:** You held the two-minute rule at least twice without breaking; every intervention was a question; the log includes the moment you most wanted to answer and what you said instead."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Drill set 6"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "List the five stall states and the correct response class for each.",
+      "Write a reframe nudge for an executive who wants to skip containment discussion and “jump to the comms part.”",
+      "The room asks “what should we do?” in unison. Give the two disciplined sentences that follow.",
+      "Why does answering “destroy the finding”? Answer in one paragraph a consultant could repeat to a skeptical manager.",
+      "Name three changes a remote session requires and three disciplines that do not change."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Answer key 6"
+    },
+    {
+     "type": "para",
+     "text": "**1.** Normal processing → wait; ownership gap → wait longer and timestamp it (the silence is the finding); facilitator dependency → break the pattern with a process question; psychological-safety issue → enforce the no-blame clause explicitly and redirect; genuine confusion → restate the inject in plainer terms without changing what it tests."
+    },
+    {
+     "type": "para",
+     "text": "**2.** Sample (illustrative): “The comms decisions at MP-INJ-06 will be harder if we haven’t decided what we are communicating *about* — if you had to defend the containment call to the board in 24 hours, what would you need documented?” It reframes consequence without refusing the executive’s concern."
+    },
+    {
+     "type": "para",
+     "text": "**3.** “What does your plan say happens next? And who, specifically, is empowered to make that call right now?” Then wait. If the plan is silent, that silence is the finding and goes in the log with a timestamp."
+    },
+    {
+     "type": "para",
+     "text": "**4.** Because the AAR records what the organization did, not what the facilitator suggested. When the facilitator answers, the observable behavior becomes “team followed facilitator’s guidance” — untestable against the plan, unownable by the team, and worthless as evidence. The gap the exercise existed to expose stays hidden behind the facilitator’s competence; the client paid to see their own process, and got a performance instead."
+    },
+    {
+     "type": "para",
+     "text": "**5.** Changes: dedicated tagged exercise channel with structured inject delivery; a visible observer logging into a shared template; inject timing rehearsed against platform latency (plus camera-on norms where culturally appropriate). Unchanged: silence discipline, the two-minute rule, the nudge families, the no-blame clause, the 20 percent rule."
+    },
+    {
+     "type": "h2",
+     "text": "Checklist 6 — Facilitation gate"
+    },
+    {
+     "type": "list",
+     "items": [
+      "I can state my nudge for the five likeliest stalls in this specific scenario before opening the exercise.",
+      "My talk-time plan is under 20 percent, and the scribe knows to notice if I break it.",
+      "The two-minute rule and the minimal-information fallback are agreed with the sponsor in advance.",
+      "Remote: exercise channel, observer template, and latency-rehearsed timings are set."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Module 7 — Evidence, Findings, and Validation",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "**Learning objectives.** Capture with the scribe form and observer template; run the two-stage AAR; transform observations into findings with the seven-element anatomy; assign category, severity, owner, and validation; compute the five program metrics."
+    },
+    {
+     "type": "keybox",
+     "title": "Lab 7.1 — From session log to AAR (using the app’s export)",
+     "paras": [
+      "**Objective:** Convert a real session’s raw material into an accountable report.",
+      "**Before you start:** The Module 6 rehearsal run’s JSON/CSV export, the scribe form, and Chapter 7.",
+      "**Steps:** Take the app’s session export (or the drill log if you ran on paper) and produce: the hot-wash summary (within the lab, role-play it), then the formal AAR containing at least five observations transformed into findings — each with category, severity, named owner, due date, and validation method. Compute the three time metrics from the export’s timestamps. Mark every invented detail as illustrative.",
+      "**Deliverable:** Hot-wash notes, the formal AAR’s findings table, and the metrics table.",
+      "**Self-check:** Every finding survives the five-minute executive test; every owner is a person, not a team; every validation method is a test of behavior, not a review of a document."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Drill set 7"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "What exactly does the hot-wash produce, and what does it deliberately not produce?",
+      "Convert to a finding: “At MP-INJ-05 the team waited for the infrastructure lead to check backups; he was in a flight; nobody else knew the restore procedure.”",
+      "Why is resistance to naming owners itself a governance finding?",
+      "Order the validation ladder from weakest to strongest and say which rung a High-severity finding demands.",
+      "Which two metrics must be read together to keep closure numbers honest, and why?"
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Answer key 7"
+    },
+    {
+     "type": "para",
+     "text": "**1.** Raw impressions: what felt hardest, what surprised, what felt unclear, what worked better than expected, what you would do differently tonight. It deliberately produces no findings — structure comes at stage 2, when notes can be checked against the session log."
+    },
+    {
+     "type": "para",
+     "text": "**2.** Sample (illustrative): Finding — “Backup-restore capability is single-person dependent: at MP-INJ-05 (T+1:58) verification stalled 18 minutes because only the infrastructure lead knew the restore procedure (Tooling/Execution gap). Impact: recovery posture decisions were made without backup confidence. Owner: [named infrastructure lead]. Due: two weeks. Validation: micro-exercise in which a second operator restores the two flagged job sets unassisted.” Category: Tooling (with an Execution element); severity High; rung: micro-exercise."
+    },
+    {
+     "type": "para",
+     "text": "**3.** Because accountability lives in names: a finding owned by “the SOC team” has no calendar, no manager, and no performance context, so it cannot be closed or validated. Refusal to name an owner reveals that governance cannot allocate responsibility — a gap in authority, which is precisely what the governance category exists to record."
+    },
+    {
+     "type": "para",
+     "text": "**4.** Documentation check → walkthrough → micro-exercise → repeat observation. A High-severity finding demands at least a micro-exercise; documentation alone is the weakest rung and closes nothing by itself."
+    },
+    {
+     "type": "para",
+     "text": "**5.** Findings closed on time and repeat-finding rate. Closure without the repeat metric can mean findings are being marked closed and quietly reopening; the repeat rate catches root-cause work. The repeat rate alone can also flatter a program that simply stops recording old findings — the closure metric catches that."
+    },
+    {
+     "type": "h2",
+     "text": "Checklist 7 — Accountability gate"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Scribe form and observer template were in use before the exercise started.",
+      "Hot-wash happened within 30 minutes of exercise end; summary out within 24 hours.",
+      "Every finding has category, severity, named owner, due date, and validation method.",
+      "Metrics are computed from timestamps, not recollection."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Module 8 — Program, Metrics, and Institutionalization",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "**Learning objectives.** Turn a single engagement into a quarterly program; build and rotate a scenario library; advance maturity deliberately; present the sponsor view (current, prior, target, interpretation, next validation); apply the Definition of Done and the ten-question checklist."
+    },
+    {
+     "type": "keybox",
+     "title": "Lab 8.1 — The two-quarter program plan",
+     "paras": [
+      "**Objective:** Design the program that prevents the drawer.",
+      "**Before you start:** The Module 7 AAR and Chapter 8.",
+      "**Steps:** Produce a two-quarter plan for Merlion Pay: Q1 closes the AAR’s top three findings with micro-exercises (opening objectives cite the AAR’s inject IDs); Q2 runs a fresh scenario at the same maturity level that re-tests the closed findings unannounced and rotates the scenario family. Include the metrics targets for both quarters, the sponsor-view table, and one paragraph on which program elements get transferred to internal staff (facilitator training, templates, library).",
+      "**Deliverable:** The two-quarter plan with sponsor view.",
+      "**Self-check:** Every Q1 objective traces to a specific finding and inject ID; Q2’s re-tests are unannounced; the maturity level does not advance until Q1 findings are validated; the transfer paragraph names who owns the program after Q2."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Drill set 8"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "State the Definition of Done chain and name the link most often missing in practice.",
+      "Which of the ten final-checklist questions does the “drawer” engagement of Pitfall Lab 8 fail first?",
+      "Give two reasons a scenario family should be retired after roughly three runs.",
+      "What makes the retainer model strategically valuable beyond revenue?",
+      "Draft the sponsor-view row (current / prior / target / interpretation / next validation) for time-to-containment-decision: Q0 22:00, Q1 14:30, target 10:00."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Answer key 8"
+    },
+    {
+     "type": "para",
+     "text": "**1.** Observation → finding → ownership → remediation → validation → program linkage. The most often missing link in practice is validation: findings are remediated on paper and never re-tested, which is why they reappear."
+    },
+    {
+     "type": "para",
+     "text": "**2.** “Did you define at least one follow-up exercise or validation activity?” — the engagement produced a report but no scheduled proof. (The ownership questions are close seconds; argue your choice from the chain.)"
+    },
+    {
+     "type": "para",
+     "text": "**3.** Because three runs of a family with closing findings stops generating new learning (participants have rehearsed its decisions), and because the threat environment moves — the family’s techniques and third parties age. Rotation also re-tests adaptability rather than memory."
+    },
+    {
+     "type": "para",
+     "text": "**4.** Accumulated institutional knowledge raises switching costs and converts the relationship from vendor to program partner: the consultant carries the client’s scenario history, maturity evidence, and validation record — context no competitor can replicate quickly, and the client gets continuity for free."
+    },
+    {
+     "type": "para",
+     "text": "**5.** Sample row (illustrative): Current 14:30 · Prior 22:00 · Target 10:00 · Interpretation — improving after delegation-clause remediation; still slower than target, concentrated in weekend scenarios; · Next validation — unannounced weekend declare-and-contain micro-exercise in Q2."
+    },
+    {
+     "type": "h2",
+     "text": "Checklist 8 — Program gate"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Next cycle’s objectives trace to this cycle’s validation results.",
+      "Maturity advances only when findings are closed and capabilities demonstrated.",
+      "The scenario library has a rotation and retirement rule.",
+      "Internal capability transfer (facilitator, templates, library) is scheduled, not aspirational."
+     ]
+    },
+    {
+     "type": "h2",
+     "text": "Debugging challenges — diagnose the broken engagement"
+    },
+    {
+     "type": "para",
+     "text": "Each challenge below describes a flawed engagement. Diagnose the primary failure mode, the broken operating-model link, and the first corrective action. One-paragraph answers; a model diagnosis follows each."
+    },
+    {
+     "type": "para",
+     "text": "**D1.** An exercise’s MSEL has 22 injects in three hours; participants later describe it as “blur.” *Model: inject spam without decision points; broken at Decision; fix by cutting to 4-6 decision-rich injects (15-25 minutes each).*"
+    },
+    {
+     "type": "para",
+     "text": "**D2.** The sponsor attends as a participant, answers every question directed at the team, and the AAR records a flawless response. *Model: consultant-as-hero by proxy (sponsor dominance); broken at Observation; fix via the RoE’s ground rules — sponsor observes, and the “no answering for other roles” rule is restated at the stall.*"
+    },
+    {
+     "type": "para",
+     "text": "**D3.** The AAR lists nine findings with owners like “IT” and “comms.” Six months later, none are closed. *Model: template AAR / no individual ownership; broken at Finding; fix with the seven-element anatomy and the governance finding for the ownership refusal.*"
+    },
+    {
+     "type": "para",
+     "text": "**D4.** An L4 validation exercise is scheduled; the SOC’s sandbox needs two weeks of setup that nobody has budgeted. *Model: maturity mismatch (tooling reality vs. exercise level); broken at Decision/Risk; fix by re-scoping to L3 and adding sandbox readiness as its own roadmap finding.*"
+    },
+    {
+     "type": "para",
+     "text": "**D5.** The same “MFA exception” finding appears in three consecutive AARs, each marked “closed — policy updated.” *Model: validation theater (documentation-only closure); broken at Validation; fix with an unannounced micro-exercise and repeat-observation tracking of the repeat-finding metric.*"
+    },
+    {
+     "type": "h2",
+     "text": "Rubric for self-assessment (all labs)"
+    },
+    {
+     "type": "table",
+     "caption": "Table W.1 — Lab rubric: score each deliverable 1-4 and total /16 before checking answers.",
+     "headers": [
+      "Criterion",
+      "1 — Emerging",
+      "2 — Developing",
+      "3 — Proficient",
+      "4 — Exemplary"
+     ],
+     "widths": [
+      16,
+      21,
+      21,
+      21,
+      21
+     ],
+     "rows": [
+      [
+       "Specificity",
+       "Generic to any org",
+       "Some client detail",
+       "Client-specific throughout",
+       "Evidence-grade detail with named systems/roles"
+      ],
+      [
+       "Decision design",
+       "Topics, no decisions",
+       "Decisions, weak owners",
+       "Decision + owner + observable",
+       "Scorecard-balanced, staircase-planned"
+      ],
+      [
+       "Evidence chain",
+       "Links missing",
+       "Chain stated, not applied",
+       "Chain applied to deliverable",
+       "Every claim traceable to an observation"
+      ],
+      [
+       "Discipline",
+       "Facilitator answers",
+       "Occasional answering",
+       "Nudges used consistently",
+       "Silence diagnosed and logged as data"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

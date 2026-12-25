@@ -1,0 +1,215 @@
+{
+ "title": "TTX Forge Student Guide",
+ "subtitle": "Pre-class preparation, module summaries, lab instructions, self-checkpoints, glossary, and your 30/60/90-day action plan — Draft Edition",
+ "meta": [
+  "Author: Sean Wong — Enterprise Architect, ACTA-certified Technical Trainer",
+  "Companion to: TTX Forge: The Cyber Tabletop Field Manual",
+  "License: Code MIT / Text and figures CC BY-SA 4.0",
+  "Status: Draft Edition (complete content, pre-publication review)"
+ ],
+ "id": "student-guide",
+ "abstract": [
+  "Welcome to the TTX Forge workshop. This guide is your single companion through the course: what to do before day one, what each module covers, exactly how every lab runs, where to check your own understanding, and what to do in the 90 days after the course ends so the training becomes a program instead of a memory.",
+  "Everything you practice uses **illustrative sample data** — the fictional organization Merlion Pay Pte. Ltd. and its cast. No real organizations, regulators, or incidents are described, and nothing in the course is legal or regulatory advice. Your progress (visited modules, completed labs, self-check results) is tracked locally in your browser only; you can export or reset it from the Progress page at any time."
+ ],
+ "license": "CC BY-SA 4.0 (text and figures) — Draft Edition",
+ "figures": false,
+ "chapters": [
+  {
+   "title": "1. Before Class: Preparation Checklist",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Read Chapters 1-2 of the field manual (or the portal’s Applied-mode versions) — about 60 minutes.",
+      "Bring one real (sanitized) story: the last incident or near-miss where a decision was hard. You will use it in Module 2.",
+      "Open the portal, visit the **Live App** page, and accept the sandbox banner; confirm you can load the built-in Merlion Pay exercise.",
+      "Create your progress profile on the **Progress** page (it is local to your browser; export it if you will switch devices).",
+      "Print or keep handy: the ground-rules card, scribe form, and observer template (Worksheets page).",
+      "Optional for the tutorial track: Node.js 20+ installed; the tutorials rebuild the app from scratch in Parts 0-8."
+     ]
+    },
+    {
+     "type": "h1",
+     "text": "2. How the Course Works"
+    },
+    {
+     "type": "para",
+     "text": "Every module follows the same rhythm: **concept** (the chapter’s four questions), **instrument** (the template, scorecard, or MSEL), **practice** (the lab), and **checkpoint** (self-assessment you score yourself against). The workbook contains every lab and its complete answer key — the checkpoints are honest only if you score before reading. In the two-day format the rhythm compresses but never disappears; in the cohort format you do labs between sessions. Your browser tracks visited modules, completed labs, and self-check results on the Progress page; nothing leaves your machine."
+    },
+    {
+     "type": "h1",
+     "text": "3. Module Summaries"
+    },
+    {
+     "type": "table",
+     "caption": "Table 3.1 — Module map with lab and checkpoint.",
+     "headers": [
+      "Module",
+      "Core idea",
+      "Lab",
+      "Checkpoint question"
+     ],
+     "widths": [
+      16,
+      36,
+      22,
+      26
+     ],
+     "rows": [
+      [
+       "M1 Failure modes",
+       "TTX = controlled experiment; five failure modes; the five-link operating model",
+       "Lab 1.1 diagnosis",
+       "Can you name the link each failure breaks?"
+      ],
+      [
+       "M2 Scoping & maturity",
+       "Four scoping questions; behavior-based diagnostics; the L1-L4 ladder and its non-negotiable rule",
+       "Lab 2.1 questionnaire",
+       "What is your sponsor’s one-sentence uncertainty?"
+      ],
+      [
+       "M3 RoE & roles",
+       "Seven RoE elements; five participant types + command roles; the charter",
+       "Lab 3.1 RoE + charter",
+       "Can your RoE answer three live challenges?"
+      ],
+      [
+       "M4 Scenario design",
+       "Design from the risk profile; ATT&CK mapping; decision points; the scorecard",
+       "Lab 4.1 scenario",
+       "Does every inject force a decision?"
+      ],
+      [
+       "M5 The MSEL",
+       "Eleven columns; expected response as the test; facilitator notes; variance",
+       "Lab 5.1 MSEL + app",
+       "Could a stand-in facilitate from your notes?"
+      ],
+      [
+       "M6 Facilitation",
+       "20 percent rule; five stall states; two-minute rule; nudge families",
+       "Lab 6.1 stall drill",
+       "Did you hold the silence when it counted?"
+      ],
+      [
+       "M7 Findings & AAR",
+       "Two-stage AAR; observation→finding; seven-element anatomy; validation ladder; metrics",
+       "Lab 7.1 session→AAR",
+       "Does every finding survive the five-minute test?"
+      ],
+      [
+       "M8 Program",
+       "Quarterly cadence; scenario library; Definition of Done; ten-question checklist",
+       "Lab 8.1 two-quarter plan",
+       "Does Q1 trace to finding IDs?"
+      ]
+     ]
+    },
+    {
+     "type": "h1",
+     "text": "4. Lab Instructions (Quick Reference)"
+    },
+    {
+     "type": "para",
+     "text": "Full instructions live in the workbook; this is the at-a-glance version, including the app route for each lab."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Lab 1.1** — score the template ransomware injects on the scorecard; rewrite Inject 1. (Workbook; no app.)",
+      "**Lab 2.1** — draft and pilot your scoping questionnaire. (Workbook; bring your sanitized story.)",
+      "**Lab 3.1** — write the Merlion Pay RoE and charter; pass the three challenge tests. (Workbook.)",
+      "**Lab 4.1** — design the scenario: narrative, five decision points, ATT&CK mapping, scorecard. (Workbook + Builder on the Live App page.)",
+      "**Lab 5.1** — complete the eleven-column MSEL; recreate it in the Builder; run it solo in the Runner; export. (Live App.)",
+      "**Lab 6.1** — stall drill in rehearsal mode; nudge script; measure your talk-time. (Live App.)",
+      "**Lab 7.1** — convert your session export into a formal AAR; compute metrics. (Live App export + workbook.)",
+      "**Lab 8.1** — two-quarter program plan with sponsor view and transfer plan. (Workbook.)"
+     ]
+    },
+    {
+     "type": "callout",
+     "variant": "tip",
+     "title": "Working with the embedded app",
+     "paras": [
+      "The app on the Live App page runs entirely in your browser (sandbox mode banner explains this). Your exercises persist in local storage; **Reset / Sandbox State** returns the built-in sample; export your work (JSON/CSV) before resetting — reset clears everything back to pristine sample data. If the frame ever fails to load (blocked network), the banner’s fallback link shows the same steps as a printed card."
+     ]
+    },
+    {
+     "type": "h1",
+     "text": "5. Self-Checkpoints"
+    },
+    {
+     "type": "para",
+     "text": "Score yourself 1-4 after each module (1 = cannot yet, 4 = could teach it). Any module scoring under 3 gets its chapter re-read and the lab re-run before the next session — the mastery tracker records these so you can see the trend."
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "I can name the five failure modes and the operating-model link each one breaks.",
+      "I can run the four scoping questions and defend a maturity placement with behavioral evidence.",
+      "I can write a seven-element RoE that answers three live challenges without improvising.",
+      "I can design a scenario where every inject forces a decision, an owner, and an observable behavior.",
+      "I can build a full MSEL whose expected responses a stand-in facilitator could use.",
+      "I can hold silence for two minutes and diagnose which of the five stall states I am watching.",
+      "I can transform a raw observation into a finding with all seven elements and a validation method.",
+      "I can present a two-quarter program whose opening objectives cite finding IDs."
+     ]
+    },
+    {
+     "type": "h1",
+     "text": "6. Glossary (Fast Reference)"
+    },
+    {
+     "type": "para",
+     "text": "The full glossary is Appendix A of the field manual. The ten terms you will use most in class: **AAR**, **decision friction**, **decision point**, **hot-wash**, **inject**, **micro-exercise**, **MSEL**, **nudge**, **RoE**, **validation ladder**. When a classmate uses a term you cannot define, stop and look it up together — the glossary habit is part of the discipline."
+    },
+    {
+     "type": "h1",
+     "text": "7. Your 30/60/90-Day Action Plan"
+    },
+    {
+     "type": "para",
+     "text": "The course ends when you can run the loop without us. Fill this plan on the last afternoon (block D2-9) and put the first date in your calendar before you leave."
+    },
+    {
+     "type": "table",
+     "caption": "Table 7.1 — Post-course action plan (complete in class).",
+     "headers": [
+      "Window",
+      "Action",
+      "Done when"
+     ],
+     "widths": [
+      14,
+      56,
+      30
+     ],
+     "rows": [
+      [
+       "Day 30",
+       "Run one micro-exercise (20-30 min) with your own team using the app’s Builder on a real (sanitized) worry; hot-wash it",
+       "Session log exported; one finding with owner"
+      ],
+      [
+       "Day 60",
+       "Facilitate a full L2 table read (90 min) from your MSEL; run both AAR stages",
+       "Formal AAR with 3+ validated findings"
+      ],
+      [
+       "Day 90",
+       "Present the sponsor view (metrics + next validation) and secure the next exercise date",
+       "A calendar invitation, not a hope"
+      ]
+     ]
+    },
+    {
+     "type": "para",
+     "text": "Keep using the portal after class: the library page accepts your own documents and scenario uploads, the 3D game rehearses containment decisions in five-minute sittings, and the Progress page is your evidence trail. The tutorials remain the path if you want to bend the tooling to your organization’s vocabulary — everything in it is FOSS and yours to modify."
+    }
+   ]
+  }
+ ]
+}
